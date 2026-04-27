@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Snapz</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,900;1,900&family=DM+Sans:wght@400;500&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0F1120; color: #C8CDDA; font-family: 'DM Sans', sans-serif; font-size: 16px; line-height: 1.7; }
+a { color: #FF7EB3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.header { padding: 32px 0; border-bottom: 1px solid #1A1B2E; }
+.header-inner { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+.logo { font-family: 'Montserrat', sans-serif; font-weight: 900; font-style: italic; font-size: 28px; color: #FF7EB3; letter-spacing: -1px; }
+
+.container { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+
+h1 { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 36px; color: #FFFFFF; margin-bottom: 8px; letter-spacing: -0.5px; }
+.subtitle { font-size: 14px; color: #636880; margin-bottom: 48px; font-family: 'DM Mono', monospace; }
+
+h2 { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF; margin-top: 40px; margin-bottom: 16px; }
+
+p { margin-bottom: 16px; }
+
+.highlight-box { background: #1A1B2E; border-left: 3px solid #FF7EB3; border-radius: 0 8px 8px 0; padding: 20px 24px; margin: 24px 0; }
+.highlight-box p { margin-bottom: 0; color: #E2E4ED; }
+
+ul { margin: 12px 0 16px 24px; }
+li { margin-bottom: 8px; }
+
+.badge { display: inline-block; background: #162040; color: #FF7EB3; font-family: 'DM Mono', monospace; font-size: 13px; padding: 4px 12px; border-radius: 6px; margin-bottom: 24px; }
+
+.footer { border-top: 1px solid #1A1B2E; padding: 32px 0; text-align: center; font-size: 14px; color: #636880; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <a href="/" class="logo">Snapz</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Last updated: April 27, 2026</p>
+
+  <span class="badge">Zero data collection</span>
+
+  <div class="highlight-box">
+    <p><strong>The short version:</strong> Snapz does not collect, store, transmit, or share any of your data. Your screenshots never leave your device. There are no servers, no analytics, no tracking, and no accounts.</p>
+  </div>
+
+  <h2>What Snapz Does</h2>
+  <p>Snapz is a Chrome browser extension that captures screenshots of browser tabs, provides editing and annotation tools, and exports the final image. All processing happens entirely within your browser on your local device.</p>
+
+  <h2>Data We Collect</h2>
+  <p>None. Snapz collects no personal data, usage data, analytics, telemetry, or any other information of any kind. There is no backend server. The extension makes zero network requests.</p>
+
+  <h2>Screenshots and Images</h2>
+  <p>When you capture a screenshot with Snapz, the image is temporarily stored in your browser's local storage (chrome.storage.local) solely to pass it from the capture step to the editor. This data exists only on your device, is never transmitted anywhere, and is overwritten with each new capture. Snapz has no ability to access, read, or transmit your screenshots to any external service.</p>
+
+  <h2>Permissions Explained</h2>
+  <p>Snapz requests the minimum permissions required to function. Here is what each permission does and why it is needed:</p>
+  <ul>
+    <li><strong>activeTab</strong> — allows Snapz to capture a screenshot of the tab you are currently viewing, but only when you explicitly trigger a capture. Snapz cannot access any other tabs or any tab content in the background.</li>
+    <li><strong>scripting</strong> — allows Snapz to inject the region-selection overlay when you choose "Capture Region." This overlay is a visual tool for selecting an area and does not read or access any page content. It is removed immediately after use.</li>
+    <li><strong>storage</strong> — allows Snapz to save your preferences (such as presets and settings) and temporarily hold the captured screenshot locally so the editor can display it. All storage is local to your device.</li>
+    <li><strong>notifications</strong> — allows Snapz to show a brief confirmation when a screenshot is copied to your clipboard.</li>
+    <li><strong>contextMenus</strong> — allows Snapz to add a right-click menu option for quick capture.</li>
+  </ul>
+
+  <h2>Third-Party Services</h2>
+  <p>Snapz uses no third-party services, APIs, SDKs, analytics platforms, crash reporters, or advertising networks. There are no external dependencies that transmit data.</p>
+
+  <h2>Cookies and Tracking</h2>
+  <p>Snapz does not use cookies, local tracking, fingerprinting, or any other tracking mechanism.</p>
+
+  <h2>Children's Privacy</h2>
+  <p>Snapz does not collect any data from anyone, including children. Since no personal information is collected, there are no age-related concerns.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>If we ever change this policy, we will update the "Last updated" date at the top of this page. Any material changes (such as introducing data collection) would be communicated through the Chrome Web Store update notes. As of today, Snapz has never collected data and has no plans to do so.</p>
+
+  <h2>Open Source</h2>
+  <p>Snapz is open source. You can inspect the complete source code on <a href="https://github.com/mxsblc/screenshotapp" target="_blank" rel="noopener">GitHub</a> to verify that no data is collected or transmitted.</p>
+
+  <h2>Contact</h2>
+  <p>If you have any questions about this privacy policy, you can reach us by opening an issue on our <a href="https://github.com/mxsblc/screenshotapp/issues" target="_blank" rel="noopener">GitHub repository</a>.</p>
+
+</div>
+
+<div class="footer">
+  <p>&copy; 2026 Snapz. <a href="/">Back to home</a></p>
+</div>
+
+</body>
+</html>
